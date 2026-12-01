@@ -7,7 +7,8 @@ excerpt:
 date: 2024-09-06
 venue: 
 type: Submitted
-paperurl: https://doi.org/10.48550/arXiv.2409.04107
+paperurl: 
+arxivurl: https://arxiv.org/abs/2409.04107
 citation: '<b> Rishabh Ravi</b>, Kaushani Majumder, Kalp Vyas, Satish Mulleti;'
 ---
 
