@@ -1,0 +1,22 @@
+---
+layout: archive
+title: "Service"
+permalink: /service/
+author_profile: true
+redirect_from:
+  - /teaching/
+---
+
+{% include base_path %}
+
+<h2>Teaching</h2>
+<hr />
+
+{% assign by_institution = site.teaching | group_by: "institution" %}
+{% for group in by_institution %}
+  <h3>{{ group.name | default: "Other" }}</h3>
+  {% assign courses = group.items | sort: "date" | reverse %}
+  {% for post in courses %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endfor %}
