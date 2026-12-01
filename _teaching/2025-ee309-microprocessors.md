@@ -1,10 +1,9 @@
 ---
-title: " EE 709 Testing and Verification of VLSI Circuits"
+title: "EE 309 Microprocessors"
 collection: teaching
-type: "Advanced course"
+type: "Undergraduate course"
 permalink: 
 venue: "Department of Electrical Engineering, IIT Bombay"
-date: 2024-01-01
+date: 2025-01-01
 location: "Mumbai, India"
 ---
-

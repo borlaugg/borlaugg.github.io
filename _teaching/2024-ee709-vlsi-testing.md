@@ -1,5 +1,5 @@
 ---
-title: " EE 779 Advanced Topics in Signal Processing"
+title: "EE 709 Testing and Verification of VLSI Circuits"
 collection: teaching
 type: "Advanced course"
 permalink: 
