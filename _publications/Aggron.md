@@ -7,6 +7,6 @@ excerpt: ''
 date: 2026-12-01
 venue: 'Under submission'
 type: Submitted
-paperurl: 
+paperurl: https://arxiv.org/abs/2611.26435v1
 citation: 
 ---
