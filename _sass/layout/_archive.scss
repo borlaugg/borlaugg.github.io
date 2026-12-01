@@ -243,3 +243,23 @@
     }
   }
 }
+
+/*
+   Section headings on list pages (Publications, Service)
+   Keep a clear hierarchy: page title > section > subsection > item title.
+   ========================================================================== */
+
+.archive__section-title {
+  margin: 1.5em 0 0.25em;
+  font-size: 1.4em;
+  font-style: italic;
+}
+
+.archive__subsection-title {
+  margin: 1em 0 0;
+  font-size: 1.15em;
+}
+
+.archive .archive__item-title {
+  font-size: 1em;
+}

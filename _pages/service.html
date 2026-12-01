@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-<h2>Reviewing</h2>
+<h2 class="archive__section-title">Reviewing</h2>
 <hr />
 
 <div class="list__item">
@@ -19,12 +19,12 @@ redirect_from:
   </article>
 </div>
 
-<h2>Teaching</h2>
+<h2 class="archive__section-title">Teaching</h2>
 <hr />
 
 {% assign by_institution = site.teaching | group_by: "institution" %}
 {% for group in by_institution %}
-  <h3>{{ group.name | default: "Other" }}</h3>
+  <h3 class="archive__subsection-title">{{ group.name | default: "Other" }}</h3>
   {% assign courses = group.items | sort: "date" | reverse %}
   {% for post in courses %}
     {% include archive-single.html %}
