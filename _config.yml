@@ -12,10 +12,10 @@ site_theme               : "default"
 title                    : "Rishabh Ravi"
 title_separator          : "-"
 name                     : &name "Rishabh Ravi"
-description              : &description "personal description"
+description              : &description "Rishabh Ravi - graduate student in Computer Science at UIUC"
 url                      : https://borlaugg.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "borlaugg/academicpages.github.io"
+repository               : "borlaugg/borlaugg.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.png"
   name             : "Rishabh Ravi"
   pronouns         : # example: "she/her"  
-  bio              : "First year Grad at UIUC"
+  bio              : "Second-year Grad Student at UIUC"
   location         : "United States"
   employer         : "University of Illinois"
   uri              : # URL
@@ -177,6 +177,8 @@ exclude:
   - Capfile
   - config
   - Dockerfile
+  - docker-compose.yaml
+  - _config_docker.yml
   - Gemfile
   - Gruntfile.js
   - gulpfile.js
