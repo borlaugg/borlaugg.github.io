@@ -7,7 +7,7 @@ excerpt: ''
 date: 2026-07-16
 venue: 'SECRYPT'
 type: Published
-paperurl: 
+paperurl: https://www.scitepress.org/Papers/2026/150530/150530.pdf
 citation: 'Tejeshwar Bhagatsing Thorawade, <b>Rishabh Ravi</b>, Keerthisagar Kokkiligadda, Nirmal Boran and Virendra Singh; International Conference on Security and Cryptography (SECRYPT) 2026, Porto, Portugal, July 2026'
 ---
 
